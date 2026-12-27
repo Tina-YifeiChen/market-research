@@ -1,6 +1,6 @@
 ---
 name: market-research
-description: 科学地规划、执行、审查市场调查、市场研究、用户研究及社会科学问卷调查；适用于从零梳理调研问题、选择定性/定量方法、市场规模与竞争分析、抽样及样本量、设计问卷与访谈、预测试、收集和清洗真实数据、SPSS/R/Python统计、检验假设、研究报告与经营决策。也适用于跨机构、跨群体研究及已有调研方案的诊断。
+description: 科学地规划、执行、审查市场调查、市场研究、用户研究及社会科学问卷调查；适用于从零梳理调研问题、选择定性/定量方法、市场规模与竞争分析、抽样及样本量、设计问卷与访谈、预测试、收集和清洗真实数据、SPSS/R/Python统计、检验假设、研究报告与经营决策。也适用于跨机构、跨群体研究及已有调研方案的诊断。 Use for market research, market sizing, competitive analysis, consumer insights, product and UX research, social science surveys, questionnaire design and audit, interview guides, sampling, sample size and statistical power, fieldwork, data cleaning, quantitative and qualitative analysis, SPSS/R/Python, research reports, and evidence-based business decisions.
 ---
 
 # 科学市场调查 | Market Research
